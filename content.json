@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "brand": {
+      "name": "Elena Varga"
+    },
+    "items": [
+      {
+        "text": "About",
+        "href": "#about"
+      },
+      {
+        "text": "Work",
+        "href": "#work"
+      },
+      {
+        "text": "Contact",
+        "href": "#contact"
+      }
+    ]
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Elena Varga",
+    "title": "Digital Product Designer & Brand Strategist",
+    "description": "I design user-centric digital products and help brands tell compelling stories through visual and interactive experiences.",
+    "primaryCTA": {
+      "text": "View My Work",
+      "href": "#work"
+    },
+    "secondaryCTA": {
+      "text": "Let's Collaborate",
+      "href": "#contact"
+    },
+    "imageKeywords": "designer,creative,workspace,studio,portfolio"
+  },
+  "about": {
+    "badge": "About Me",
+    "title": "My Story",
+    "bio": [
+      "With over 5 years of experience in digital product design, I\u2019ve worked with startups and Fortune 500 companies to build intuitive, data-driven products that scale.",
+      "My expertise spans UI/UX design, brand identity, visual storytelling, and design systems. I\u2019m passionate about bridging the gap between user needs and business goals."
+    ],
+    "highlights": [
+      {
+        "value": "40+",
+        "label": "Client Projects"
+      },
+      {
+        "value": "7+",
+        "label": "Industries Served"
+      },
+      {
+        "value": "98%",
+        "label": "Client Retention Rate"
+      }
+    ]
+  },
+  "work": {
+    "badge": "Portfolio",
+    "title": "Featured Projects",
+    "projects": [
+      {
+        "title": "HealthTrack Mobile App",
+        "category": "UI/UX Design",
+        "description": "Designed a patient-centric health tracking app with a focus on accessibility and usability for chronic illness management.",
+        "imageKeywords": "mobile,app,healthcare,design,ui",
+        "tags": [
+          "Healthcare",
+          "Mobile",
+          "Accessibility"
+        ]
+      },
+      {
+        "title": "EduTech Learning Platform",
+        "category": "Brand Strategy",
+        "description": "Rebranded a K-12 education platform to align with modern learning trends and developed a visual identity that resonates with teachers and students.",
+        "imageKeywords": "education,branding,website,design,interface",
+        "tags": [
+          "Education",
+          "Branding",
+          "Web Design"
+        ]
+      },
+      {
+        "title": "SaaS Dashboard Redesign",
+        "category": "UX Research & UI Design",
+        "description": "Redesigned a complex data analytics dashboard to improve user onboarding and reduce time-to-insight by 30%.",
+        "imageKeywords": "data,analytics,dashboard,ui,ux",
+        "tags": [
+          "SaaS",
+          "Analytics",
+          "Dashboard"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Contact",
+    "title": "Get In Touch",
+    "description": "I\u2019m currently open to new collaborations and freelance opportunities.",
+    "email": "elena.varga@designportfolio.com"
+  },
+  "footer": {
+    "brand": {
+      "name": "Elena Varga",
+      "tagline": "Designing for impact, clarity, and connection."
+    },
+    "copyright": "\u00a9 2026 Elena Varga. All rights reserved."
+  }
+}
